@@ -206,17 +206,21 @@ Selected courses I have completed in artificial intelligence and prompt engineer
 
 ## 📊 GitHub Statistics
 
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MDASHRAFUDDINTANVIR1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=0891B2&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=MDASHRAFUDDINTANVIR1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=0891B2&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDASHRAFUDDINTANVIR1&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MDASHRAFUDDINTANVIR1&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=MDASHRAFUDDINTANVIR1&hide_border=true&background=0D1117&stroke=0D1117&ring=0891B2&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=MDASHRAFUDDINTANVIR1&hide_border=true&background=0D1117&stroke=0D1117&ring=0891B2&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Contribution Streak"/>
 
 </div>
+
+---
 
 ---
 
